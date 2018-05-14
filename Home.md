@@ -1,6 +1,38 @@
 **Development Area** -- You probably want our [website](https://neomutt.org)
 
-## `E:` Easy [![good-first-issue](labels/good-first-issue.png)](https://github.com/neomutt/neomutt/labels/good%20first%20issue)
+## I: Ideas / Investigation
+
+**Ideas**
+
+- STAILQ (easy)
+  - PgpSignature
+  - SmimeKey
+  - Pattern (lots)
+  - RegexList (lots)
+- STAILQ (hard)
+  - Body
+  - Address
+  - Buffy
+  - HashElem
+  - MuttThread (double)
+- Encapsulate auto-completion
+- Return warnings from `parse_*()` functions
+- Combine `functions.h` and `opcode.h`
+- `mutt_question()`
+- Summary pages
+  about, bind, changelog, color, credits, help, messages, pattern, scripts, set, tips, version
+- Eliminate pgpewrap using `%(...)` expando
+- Validator for config format strings
+- Standardise: `strsep()`\*3, `strtok()`\*28, `strtok_r()`\*3
+- Standardise: `mbtowc()`\*1, `mbrtowc()`\*21
+- Fix places where `mutt_expando_format()` requires `Mutt*Window`
+- Matcher for Index, Sidebar, Key lists, etc
+
+<!--
+**Investigations**
+-->
+
+## E: Easy [![good-first-issue](labels/good-first-issue.png)](https://github.com/neomutt/neomutt/labels/good%20first%20issue)
 
 > This is an "easy" task ([find more](https://github.com/neomutt/neomutt/issues?q=label:"good%20first%20issue"+is:open)) and it's open to everyone, [_read more..._](https://neomutt.org/dev/easy-tasks)
 
@@ -12,7 +44,7 @@
 - [ ] [issue](https://github.com/neomutt/neomutt/issues/1152) [Script the deployment of Code Docs](E%3A%20Script%20the%20deployment%20of%20Code%20Docs)
 - [X] [issue](https://github.com/neomutt/neomutt/issues/1149) [Split up mutt_resize_screen()](E%3A%20Split%20up%20mutt_resize_screen())
 
-## `M:` Medium [![help-wanted](labels/help-wanted.png)](https://github.com/neomutt/neomutt/issues?q=label%3A%22help+wanted%22+-label%3A%22good+first+issue%22)
+## M: Medium [![help-wanted](labels/help-wanted.png)](https://github.com/neomutt/neomutt/issues?q=label%3A%22help+wanted%22+-label%3A%22good+first+issue%22)
 
 > Looking for something easier?  ([try these](https://github.com/neomutt/neomutt/issues?q=label:"good%20first%20issue"+is:open))
 
@@ -30,7 +62,7 @@
 - [Driving NeoMutt](M%3A%20Driving%20NeoMutt)
 - [Named Mailboxes](M%3A%20Named%20Mailboxes)
 
-## `X:` Completed
+## X: Completed
 
 - [issue](https://github.com/neomutt/neomutt/issues/1154) [pull](https://github.com/neomutt/neomutt/issues/1158) [Convert Myvars to use STAILQ](X%3A%20Convert%20Myvars%20to%20use%20STAILQ)
 - [issue](https://github.com/neomutt/neomutt/issues/1151) [pull](https://github.com/neomutt/neomutt/issues/1171) [Eliminate static variable in mutt_file_dirname()](X%3A%20Eliminate%20static%20variable%20in%20mutt_file_dirname())
