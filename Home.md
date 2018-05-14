@@ -1,0 +1,39 @@
+**Development Area** -- You probably want our [website](https://neomutt.org)
+
+## `E:` Easy [![good-first-issue](labels/good-first-issue.png)](https://github.com/neomutt/neomutt/labels/good%20first%20issue)
+
+> This is an "easy" task ([find more](https://github.com/neomutt/neomutt/issues?q=label:"good%20first%20issue"+is:open)) and it's open to everyone, [_read more..._](https://neomutt.org/dev/easy-tasks)
+
+- [ ] [issue](https://github.com/neomutt/neomutt/issues/1178) [Add :set Summary Page](E%3A%20Add%20%3Aset%20Summary%20Page)
+- [X] [issue](https://github.com/neomutt/neomutt/issues/1153) [Convert Aliases to use STAILQ](E%3A%20Convert%20Aliases%20to%20use%20STAILQ)
+- [X] [issue](https://github.com/neomutt/neomutt/issues/1177) [Convert GroupContexts to use STAILQ](E%3A%20Convert%20GroupContexts%20to%20use%20STAILQ)
+- [ ] [issue](https://github.com/neomutt/neomutt/issues/1179) [Convert Keymaps to use STAILQ](E%3A%20Convert%20Keymaps%20to%20use%20STAILQ)
+- [X] [issue](https://github.com/neomutt/neomutt/issues/1150) [Eliminate static variable in mutt_addr_mbox_to_udomain()](E%3A%20Eliminate%20static%20variable%20in%20mutt_addr_mbox_to_udomain())
+- [ ] [issue](https://github.com/neomutt/neomutt/issues/1152) [Script the deployment of Code Docs](E%3A%20Script%20the%20deployment%20of%20Code%20Docs)
+- [X] [issue](https://github.com/neomutt/neomutt/issues/1149) [Split up mutt_resize_screen()](E%3A%20Split%20up%20mutt_resize_screen())
+
+## `M:` Medium [![help-wanted](labels/help-wanted.png)](https://github.com/neomutt/neomutt/issues?q=label%3A%22help+wanted%22+-label%3A%22good+first+issue%22)
+
+> Looking for something easier?  ([try these](https://github.com/neomutt/neomutt/issues?q=label:"good%20first%20issue"+is:open))
+
+- [ ] [issue](https://github.com/neomutt/neomutt/issues/1180) [Encapsulate the Progress Bar](M%3A%20Encapsulate%20the%20Progress%20Bar)
+- [X] [issue](https://github.com/neomutt/neomutt/issues/1165) [Refactor mktemp() to mkstemp()](M%3A%20Refactor%20mktemp()%20to%20mkstemp())
+- [ ] [issue](https://github.com/neomutt/neomutt/issues/1182) [Relative Source Files](M%3A%20Relative%20Source%20Files)
+- [ ] [issue](https://github.com/neomutt/neomutt/issues/1181) [Style Menu Options](M%3A%20Style%20Menu%20Options)
+
+**Prepared**
+
+- [Add :bind Summary Page](M%3A%20Add%20%3Abind%20Summary%20Page)
+- [Add :color Summary Page](M%3A%20Add%20%3Acolor%20Summary%20Page)
+- [Convert Patterns to use STAILQ](M%3A%20Convert%20Patterns%20to%20use%20STAILQ)
+- [Convert RegexLists to use STAILQ](M%3A%20Convert%20RegexLists%20to%20use%20STAILQ)
+- [Driving NeoMutt](M%3A%20Driving%20NeoMutt)
+- [Named Mailboxes](M%3A%20Named%20Mailboxes)
+
+## `X:` Completed
+
+- [issue](https://github.com/neomutt/neomutt/issues/1154) [pull](https://github.com/neomutt/neomutt/issues/1158) [Convert Myvars to use STAILQ](X%3A%20Convert%20Myvars%20to%20use%20STAILQ)
+- [issue](https://github.com/neomutt/neomutt/issues/1151) [pull](https://github.com/neomutt/neomutt/issues/1171) [Eliminate static variable in mutt_file_dirname()](X%3A%20Eliminate%20static%20variable%20in%20mutt_file_dirname())
+- [issue](https://github.com/neomutt/neomutt/issues/1148) [pull](https://github.com/neomutt/neomutt/issues/1169) [Move IDN version string to library](X%3A%20Move%20IDN%20version%20string%20to%20library)
+- [issue](https://github.com/neomutt/neomutt/issues/1147) [pull](https://github.com/neomutt/neomutt/issues/1157) [Split up mutt_file_lock() and mutt_file_unlock()](X%3A%20Split%20up%20mutt_file_lock()%20and%20mutt_file_unlock())
+
