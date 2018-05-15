@@ -19,14 +19,16 @@
 - Return warnings from `parse_*()` functions
 - Combine `functions.h` and `opcode.h`
 - `mutt_question()`
-- Summary pages
+- Summary pages:
   about, bind, changelog, color, credits, help, messages, pattern, scripts, set, tips, version
 - Eliminate pgpewrap using `%(...)` expando
 - Validator for config format strings
-- Standardise: `strsep()`\*3, `strtok()`\*28, `strtok_r()`\*3
-- Standardise: `mbtowc()`\*1, `mbrtowc()`\*21
+- Standardise: 3\*`strsep()`, 28\*`strtok()`, 3\*`strtok_r()`
+- Standardise: 1\*`mbtowc()`, 21\*`mbrtowc()`
 - Fix places where `mutt_expando_format()` requires `Mutt*Window`
 - Matcher for Index, Sidebar, Key lists, etc
+- Script: release branch build tests
+- De-dupe and test address functions
 
 <!--
 **Investigations**
