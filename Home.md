@@ -18,16 +18,15 @@
   about, bind, changelog, color, credits, help, messages, pattern, scripts, set, tips, version
 - Eliminate pgpewrap using `%(...)` expando
 - Validator for config format strings
-- Standardise: 3\*`strsep()`, 28\*`strtok()`, 3\*`strtok_r()`
-- Standardise: 1\*`mbtowc()`, 21\*`mbrtowc()`
 - Fix places where `mutt_expando_format()` requires `Mutt*Window`
 - Matcher for Index, Sidebar, Key lists, etc
 - Script: release branch build tests
 - De-dupe and test address functions
 
-<!--
 **Investigations**
--->
+
+- [Standardise: mbtowc(), mbrtowc()](M%3A%20Standardise%3A%20mbtowc(),%20mbrtowc().md)
+- [Standardise: strsep(), strtok(), strtok_r()](M%3A%20Standardise%3A%20strsep(),%20strtok(),%20strtok_r().md)
 
 ## E: Easy [![good-first-issue](labels/good-first-issue.png)](https://github.com/neomutt/neomutt/labels/good%20first%20issue)
 
