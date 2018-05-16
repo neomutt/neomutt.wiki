@@ -4,11 +4,6 @@
 
 **Ideas**
 
-- STAILQ (easy)
-  - PgpSignature
-  - SmimeKey
-  - Pattern (lots)
-  - RegexList (lots)
 - STAILQ (hard)
   - Body
   - Address
@@ -45,6 +40,13 @@
 - [X] [issue](https://github.com/neomutt/neomutt/issues/1150) [Eliminate static variable in mutt_addr_mbox_to_udomain()](E%3A%20Eliminate%20static%20variable%20in%20mutt_addr_mbox_to_udomain())
 - [ ] [issue](https://github.com/neomutt/neomutt/issues/1152) [Script the deployment of Code Docs](E%3A%20Script%20the%20deployment%20of%20Code%20Docs)
 - [X] [issue](https://github.com/neomutt/neomutt/issues/1149) [Split up mutt_resize_screen()](E%3A%20Split%20up%20mutt_resize_screen())
+
+**Prepared**
+
+- [Convert Pattern to use STAILQ](E%3A%20Convert%20Pattern%20to%20use%20STAILQ.md)
+- [Convert PgpSignature to use STAILQ](E%3A%20Convert%20PgpSignature%20to%20use%20STAILQ.md)
+- [Convert RegexList to use STAILQ](E%3A%20Convert%20RegexList%20to%20use%20STAILQ.md)
+- [Convert SmimeKey to use STAILQ](E%3A%20Convert%20SmimeKey%20to%20use%20STAILQ.md)
 
 ## M: Medium [![help-wanted](labels/help-wanted.png)](https://github.com/neomutt/neomutt/issues?q=label%3A%22help+wanted%22+-label%3A%22good+first+issue%22)
 
