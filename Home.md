@@ -2,7 +2,7 @@
 
 ## I: Ideas / Investigation
 
-**Ideas**
+**Ideas**:
 
 - STAILQ (hard)
   - Body
@@ -11,8 +11,6 @@
   - HashElem
   - MuttThread (double)
 - Encapsulate auto-completion
-- Combine `functions.h` and `opcode.h`
-- `mutt_question()`
 - Summary pages:
   about, bind, changelog, color, credits, help, messages, pattern, scripts, set, tips, version
 - Eliminate pgpewrap using `%(...)` expando
@@ -21,16 +19,20 @@
 - Matcher for Index, Sidebar, Key lists, etc
 - De-dupe and test address functions
 
-**Investigations**
+**Investigations**:
 
-- [Return warnings from `parse_*()` functions](I%3A%20Return%20warnings%20from%20parse%20functions.md)
-- [Script: release branch build tests](I%3A%20Script%3A%20release%20branch%20build%20tests.md)
-- [Standardise: mbtowc(), mbrtowc()](I%3A%20Standardise%3A%20mbtowc(),%20mbrtowc().md)
-- [Standardise: strsep(), strtok(), strtok_r()](I%3A%20Standardise%3A%20strsep(),%20strtok(),%20strtok_r().md)
+- [Combine functions.h and opcodes.h](I%3A%20Combine%20functions.h%20and%20opcodes.h)
+- [mutt_question()](I%3A%20mutt_question)
+- [Return warnings from `parse_*()` functions](I%3A%20Return%20warnings%20from%20parse%20functions)
+- [Script: release branch build tests](I%3A%20Script%3A%20release%20branch%20build%20tests)
+- [Standardise: mbtowc(), mbrtowc()](I%3A%20Standardise%3A%20mbtowc(),%20mbrtowc())
+- [Standardise: strsep(), strtok(), strtok_r()](I%3A%20Standardise%3A%20strsep(),%20strtok(),%20strtok_r())
 
 ## E: Easy [![good-first-issue](labels/good-first-issue.png)](https://github.com/neomutt/neomutt/labels/good%20first%20issue)
 
 > This is an "easy" task ([find more](https://github.com/neomutt/neomutt/issues?q=label:"good%20first%20issue"+is:open)) and it's open to everyone, [_read more..._](https://neomutt.org/dev/easy-tasks)
+
+**Active**:
 
 - [ ] [issue](https://github.com/neomutt/neomutt/issues/1178) [Add :set Summary Page](E%3A%20Add%20%3Aset%20Summary%20Page)
 - [X] [issue](https://github.com/neomutt/neomutt/issues/1153) [Convert Aliases to use STAILQ](E%3A%20Convert%20Aliases%20to%20use%20STAILQ)
@@ -40,23 +42,25 @@
 - [ ] [issue](https://github.com/neomutt/neomutt/issues/1152) [Script the deployment of Code Docs](E%3A%20Script%20the%20deployment%20of%20Code%20Docs)
 - [X] [issue](https://github.com/neomutt/neomutt/issues/1149) [Split up mutt_resize_screen()](E%3A%20Split%20up%20mutt_resize_screen())
 
-**Prepared**
+**Prepared**:
 
-- [Convert Pattern to use STAILQ](E%3A%20Convert%20Pattern%20to%20use%20STAILQ.md)
-- [Convert PgpSignature to use STAILQ](E%3A%20Convert%20PgpSignature%20to%20use%20STAILQ.md)
-- [Convert RegexList to use STAILQ](E%3A%20Convert%20RegexList%20to%20use%20STAILQ.md)
-- [Convert SmimeKey to use STAILQ](E%3A%20Convert%20SmimeKey%20to%20use%20STAILQ.md)
+- [Convert Pattern to use STAILQ](E%3A%20Convert%20Pattern%20to%20use%20STAILQ)
+- [Convert PgpSignature to use STAILQ](E%3A%20Convert%20PgpSignature%20to%20use%20STAILQ)
+- [Convert RegexList to use STAILQ](E%3A%20Convert%20RegexList%20to%20use%20STAILQ)
+- [Convert SmimeKey to use STAILQ](E%3A%20Convert%20SmimeKey%20to%20use%20STAILQ)
 
 ## M: Medium [![help-wanted](labels/help-wanted.png)](https://github.com/neomutt/neomutt/issues?q=label%3A%22help+wanted%22+-label%3A%22good+first+issue%22)
 
 > Looking for something easier?  ([try these](https://github.com/neomutt/neomutt/issues?q=label:"good%20first%20issue"+is:open))
+
+**Active**:
 
 - [ ] [issue](https://github.com/neomutt/neomutt/issues/1180) [Encapsulate the Progress Bar](M%3A%20Encapsulate%20the%20Progress%20Bar)
 - [X] [issue](https://github.com/neomutt/neomutt/issues/1165) [Refactor mktemp() to mkstemp()](M%3A%20Refactor%20mktemp()%20to%20mkstemp())
 - [ ] [issue](https://github.com/neomutt/neomutt/issues/1182) [Relative Source Files](M%3A%20Relative%20Source%20Files)
 - [ ] [issue](https://github.com/neomutt/neomutt/issues/1181) [Style Menu Options](M%3A%20Style%20Menu%20Options)
 
-**Prepared**
+**Prepared**:
 
 - [Add :bind Summary Page](M%3A%20Add%20%3Abind%20Summary%20Page)
 - [Add :color Summary Page](M%3A%20Add%20%3Acolor%20Summary%20Page)

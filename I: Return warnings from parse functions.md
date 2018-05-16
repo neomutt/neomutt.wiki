@@ -23,12 +23,11 @@ Define an enum for the return: success, warning, error.
 
 ### Part 2: Turn some of the Errors into Warnings
 
-Info    - there are tips or information that a user can benefit from.
-Success - an action was performed successfully.
-Warning - an action is out of the ordinary or might not be desired.
-Danger  - the system has failed to perform an action, or when the user has made an error.
+Guideline: When something's gone wrong:
 
-Information  Calls attention to a harmless condition.
-Warning      Warns about a condition that might cause harm in the future.
-Error        Reports a problem that has already happened.
-Confirmation Asks users to confirm an action.
+- Warning: Tell the user how to avoid the problem next time, e.g.
+  "color: too few parameters"
+
+- Something's gone wrong, but we don't know how to fix it
+  "parse error: file x, line y"
+
