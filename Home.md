@@ -11,7 +11,6 @@
   - HashElem
   - MuttThread (double)
 - Encapsulate auto-completion
-- Return warnings from `parse_*()` functions
 - Combine `functions.h` and `opcode.h`
 - `mutt_question()`
 - Summary pages:
@@ -20,13 +19,14 @@
 - Validator for config format strings
 - Fix places where `mutt_expando_format()` requires `Mutt*Window`
 - Matcher for Index, Sidebar, Key lists, etc
-- Script: release branch build tests
 - De-dupe and test address functions
 
 **Investigations**
 
-- [Standardise: mbtowc(), mbrtowc()](M%3A%20Standardise%3A%20mbtowc(),%20mbrtowc().md)
-- [Standardise: strsep(), strtok(), strtok_r()](M%3A%20Standardise%3A%20strsep(),%20strtok(),%20strtok_r().md)
+- [Return warnings from `parse_*()` functions](I%3A%20Return%20warnings%20from%20parse%20functions.md)
+- [Script: release branch build tests](I%3A%20Script%3A%20release%20branch%20build%20tests.md)
+- [Standardise: mbtowc(), mbrtowc()](I%3A%20Standardise%3A%20mbtowc(),%20mbrtowc().md)
+- [Standardise: strsep(), strtok(), strtok_r()](I%3A%20Standardise%3A%20strsep(),%20strtok(),%20strtok_r().md)
 
 ## E: Easy [![good-first-issue](labels/good-first-issue.png)](https://github.com/neomutt/neomutt/labels/good%20first%20issue)
 
