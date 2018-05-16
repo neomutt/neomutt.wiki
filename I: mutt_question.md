@@ -1,5 +1,3 @@
-# `mutt_question()`
-
 ## Description
 
 Allow the user to style questions.

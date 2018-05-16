@@ -1,5 +1,3 @@
-# Standardise: mbtowc(), mbrtowc()
-
 ## Description
 
 two similar functions, pick one:

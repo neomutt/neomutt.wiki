@@ -1,5 +1,3 @@
-# Standardise: strsep(), strtok(), strtok_r()
-
 ## Description
 
 three similar functions, pick one:

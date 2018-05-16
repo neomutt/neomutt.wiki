@@ -1,5 +1,3 @@
-# Combine `functions.h` and `opcodes.h`
-
 ## Description
 
 `functions.h` has 13 sets of `struct Binding` which define mappings between a

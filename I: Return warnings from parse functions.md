@@ -1,5 +1,3 @@
-# Return warnings from `parse_*()` functions
-
 ## Description
 
 All of NeoMutt's commands are defined in `init.h`  
