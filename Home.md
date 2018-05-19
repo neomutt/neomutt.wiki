@@ -18,6 +18,7 @@
 - Fix places where `mutt_expando_format()` requires `Mutt*Window`
 - Matcher for Index, Sidebar, Key lists, etc
 - De-dupe and test address functions
+- Log the caller of file (un)lock
 
 **Investigations**:
 

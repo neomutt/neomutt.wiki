@@ -23,6 +23,9 @@ perform all the tests that are required before making a release
   - without --full-doc
 - validate docs
 
+- lua test
+  `neomutt -B -F contrib/lua/test_lua-api_runner.neomuttrc`
+
 - check for whitespace errors
 - make test
 
