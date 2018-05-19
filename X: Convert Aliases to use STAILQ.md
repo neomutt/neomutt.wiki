@@ -1,3 +1,5 @@
+- **Completed** [issue](https://github.com/neomutt/neomutt/issues/1153) [pull](https://github.com/neomutt/neomutt/issues/1174)
+
 ## Description
 
 Many NeoMutt structures implement their own linked-list type.
