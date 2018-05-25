@@ -1,14 +1,14 @@
 ## Description
 
 Many NeoMutt structures implement their own linked-list type.
-The Keymaps are simply stored as a long linked list.
+The Patterns are simply stored as a long linked list.
 
 `STAILQ` is a singly-linked list with pointers to both the head and the tail.
 It's defined in [mutt/queue.h](https://github.com/neomutt/neomutt/blob/master/mutt/queue.h),
 
 **Note**: This isn't too hard, but there are lots of uses of Pattern.
 
-### Part 1: Change `struct Keymap` to use STAILQ
+### Part 1: Change `struct Pattern` to use STAILQ
 
 ### Part 2: Change all users to match
 

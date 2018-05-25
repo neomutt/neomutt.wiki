@@ -3,10 +3,10 @@
 Many NeoMutt structures implement their own linked-list type.
 The GroupContexts are simply stored as a long linked list.
 
- STAILQ  is a singly-linked list with pointers to both the head and the tail.
+`STAILQ` is a singly-linked list with pointers to both the head and the tail.
 It's defined in [mutt/queue.h](https://github.com/neomutt/neomutt/blob/master/mutt/queue.h),
 
-### Part 1: Change  struct GroupContext  to use STAILQ
+### Part 1: Change `struct GroupContext` to use STAILQ
 
 ### Part 2: Change all users to match
 
