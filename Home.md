@@ -19,6 +19,9 @@
 - Matcher for Index, Sidebar, Key lists, etc
 - De-dupe and test address functions
 - Log the caller of file (un)lock
+- Add functions to the mailbox API (parent, pretty, canonical)
+- Tab-completion for shell commands
+- Log level for file ops?
 
 **Investigations**:
 
