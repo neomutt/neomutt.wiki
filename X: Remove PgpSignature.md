@@ -1,5 +1,28 @@
 ## Description
 
+This issue has been repurposed (the original is below).
+
+The PgpSignature is only used by the pgpring tool.  
+The pgpring tool is only needed by users of PGP2 and PGP5.  
+PGP5 is over twenty years old.  
+What needs to change in NeoMutt?
+
+New goals:
+
+- remove PgpSignature from ncrypt/pgplib.[ch]
+- remove pgppubring.c
+- update Makefile.autosetup
+- remove contrib/pgp2.rc
+- remove contrib/pgp5.rc
+- remove contrib/pgp6.rc
+- update contrib/Makefile.autosetup
+
+--------------------------------------------------------------------------------
+
+# Convert PgpSignature to use STAILQ.md
+
+## Description
+
 Many NeoMutt structures implement their own linked-list type.
 The PgpSignatures are simply stored as a long linked list.
 

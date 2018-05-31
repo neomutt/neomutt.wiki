@@ -42,8 +42,7 @@
 - [ ] [issue](https://github.com/neomutt/neomutt/issues/1178) [Add :set Summary Page](E%3A%20Add%20%3Aset%20Summary%20Page)
 - [X] [issue](https://github.com/neomutt/neomutt/issues/1179) [Convert Keymaps to use STAILQ](E%3A%20Convert%20Keymaps%20to%20use%20STAILQ)
 - [ ] [issue](https://github.com/neomutt/neomutt/issues/1224) [Convert Pattern to use STAILQ](E%3A%20Convert%20Pattern%20to%20use%20STAILQ)
-- [ ] [issue](https://github.com/neomutt/neomutt/issues/1223) [Convert PgpSignature to use STAILQ](E%3A%20Convert%20PgpSignature%20to%20use%20STAILQ)
-- [ ] [issue](https://github.com/neomutt/neomutt/issues/1222) [Convert RegexList to use STAILQ](E%3A%20Convert%20RegexList%20to%20use%20STAILQ)
+- [X] [issue](https://github.com/neomutt/neomutt/issues/1222) [Convert RegexList to use STAILQ](E%3A%20Convert%20RegexList%20to%20use%20STAILQ)
 - [X] [issue](https://github.com/neomutt/neomutt/issues/1150) [Eliminate static variable in mutt_addr_mbox_to_udomain()](E%3A%20Eliminate%20static%20variable%20in%20mutt_addr_mbox_to_udomain())
 - [X] [issue](https://github.com/neomutt/neomutt/issues/1152) [Script the deployment of Code Docs](E%3A%20Script%20the%20deployment%20of%20Code%20Docs)
 - [X] [issue](https://github.com/neomutt/neomutt/issues/1149) [Split up mutt_resize_screen()](E%3A%20Split%20up%20mutt_resize_screen())
@@ -82,5 +81,6 @@ These issues are in a limbo state: awaiting more work, more thinking or some goo
 - [issue](https://github.com/neomutt/neomutt/issues/1154) [pull](https://github.com/neomutt/neomutt/pull/1158) [Convert Myvars to use STAILQ](X%3A%20Convert%20Myvars%20to%20use%20STAILQ)
 - [issue](https://github.com/neomutt/neomutt/issues/1151) [pull](https://github.com/neomutt/neomutt/pull/1171) [Eliminate static variable in mutt_file_dirname()](X%3A%20Eliminate%20static%20variable%20in%20mutt_file_dirname())
 - [issue](https://github.com/neomutt/neomutt/issues/1148) [pull](https://github.com/neomutt/neomutt/pull/1169) [Move IDN version string to library](X%3A%20Move%20IDN%20version%20string%20to%20library)
+- [issue](https://github.com/neomutt/neomutt/issues/1238) [pull](https://github.com/neomutt/neomutt/pull/1239) [Remove PgpSignature](X%3A%20Remove%20PgpSignature)
 - [issue](https://github.com/neomutt/neomutt/issues/1147) [pull](https://github.com/neomutt/neomutt/pull/1157) [Split up mutt_file_lock() and mutt_file_unlock()](X%3A%20Split%20up%20mutt_file_lock()%20and%20mutt_file_unlock())
 
