@@ -19,12 +19,12 @@
 - Matcher for Index, Sidebar, Key lists, etc
 - De-dupe and test address functions
 - Log the caller of file (un)lock
-- Add functions to the mailbox API (parent, pretty, canonical)
 - Tab-completion for shell commands
 - Log level for file ops?
 
 **Investigations**:
 
+- [Add functions to the mailbox API](I%3A%20Add%20functions%20to%20the%20mailbox%20API)
 - [Combine functions.h and opcodes.h](I%3A%20Combine%20functions.h%20and%20opcodes.h)
 - [mutt_question()](I%3A%20mutt_question)
 - [Replace mutt_bgrun with file locking and PID watching](I%3A%20Replace%20mutt_bgrun%20with%20file%20locking%20and%20PID%20watching.md)
