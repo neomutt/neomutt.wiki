@@ -17,3 +17,5 @@ like `mutt_message()` and `mutt_error()`
 
 Make all the questions use this function.
 
+Log afterwards: Question and response.
+
