@@ -26,7 +26,6 @@
 
 - [Add functions to the mailbox API](I%3A%20Add%20functions%20to%20the%20mailbox%20API)
 - [Combine functions.h and opcodes.h](I%3A%20Combine%20functions.h%20and%20opcodes.h)
-- [mutt_question()](I%3A%20mutt_question)
 - [Replace mutt_bgrun with file locking and PID watching](I%3A%20Replace%20mutt_bgrun%20with%20file%20locking%20and%20PID%20watching.md)
 - [Return warnings from `parse_*()` functions](I%3A%20Return%20warnings%20from%20parse%20functions)
 - [Script: release branch build tests](I%3A%20Script%3A%20release%20branch%20build%20tests)
