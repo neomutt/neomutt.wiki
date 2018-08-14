@@ -28,7 +28,6 @@
 - [Combine functions.h and opcodes.h](I%3A%20Combine%20functions.h%20and%20opcodes.h)
 - [Replace mutt_bgrun with file locking and PID watching](I%3A%20Replace%20mutt_bgrun%20with%20file%20locking%20and%20PID%20watching.md)
 - [Return warnings from `parse_*()` functions](I%3A%20Return%20warnings%20from%20parse%20functions)
-- [Script: release branch build tests](I%3A%20Script%3A%20release%20branch%20build%20tests)
 - [Standardise: mbtowc(), mbrtowc()](I%3A%20Standardise%3A%20mbtowc(),%20mbrtowc())
 - [Standardise: strsep(), strtok(), strtok_r()](I%3A%20Standardise%3A%20strsep(),%20strtok(),%20strtok_r())
 
@@ -53,8 +52,8 @@
 
 **Active**:
 
-- [ ] [issue](https://github.com/neomutt/neomutt/issues/1180) [Encapsulate the Progress Bar](M%3A%20Encapsulate%20the%20Progress%20Bar)
-- [ ] [issue](https://github.com/neomutt/neomutt/issues/1181) [Style Menu Options](M%3A%20Style%20Menu%20Options)
+- [X] [issue](https://github.com/neomutt/neomutt/issues/1180) [Encapsulate the Progress Bar](M%3A%20Encapsulate%20the%20Progress%20Bar)
+- [X] [issue](https://github.com/neomutt/neomutt/issues/1181) [Style Menu Options](M%3A%20Style%20Menu%20Options)
 
 **Prepared**:
 
