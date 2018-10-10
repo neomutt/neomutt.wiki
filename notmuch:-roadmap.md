@@ -8,6 +8,9 @@
    * Require different bindings for `change-folder` and `change-vfolder` to allow navigation
  * Improve ergonomics
    * `folder-hook` searches on `virtual-mailboxes` query and not name.
+   * Simplify query syntax
+      * `notmuch://` is required for all queries so why force the user to type it?
+      * Make `query=` implicit for simple queries
 
 ## Goals
  * bring `virtual-mailboxes` to feature parity with `mailboxes`
