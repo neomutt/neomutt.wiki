@@ -2,6 +2,7 @@
 
  * `virtual-mailboxes` lack feature parity with `mailboxes`
    * `sync-mailbox` does not sync with notmuch database, only underlying file changes.
+      * `modify-labels-then-hide` quasi-deletes messages for `sync-mailbox` to work. Needs a proper solution.
    * variables substitutions are unsupported
  * `virtual-mailboxes` and `mailboxes` do not mix well together.
    * `sidebar` can display either `mailboxes` or `virtual-mailboxes`, but never both
