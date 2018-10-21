@@ -12,6 +12,8 @@
    * Simplify query syntax
       * `notmuch://` is required for all queries so why force the user to type it?
       * Make `query=` implicit for simple queries
+* Poor performance with sidebar
+   * Sidebar repeatedly re-queries notmuch db for unread and total message count. Large number of `virtual-mailboxes` will cause several second redraw times.
 
 ## Goals
  * bring `virtual-mailboxes` to feature parity with `mailboxes`
