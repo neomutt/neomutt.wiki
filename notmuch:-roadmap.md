@@ -1,5 +1,7 @@
 ## Known issues
-
+ * Architectural changes introduced several bugs (these are not in a release.) <br/>
+   Tracking at https://github.com/neomutt/neomutt/issues/1369#issuecomment-433672091
+ 
  * `virtual-mailboxes` lack feature parity with `mailboxes`
    * `sync-mailbox` does not sync with notmuch database, only underlying file changes.
       * `modify-labels-then-hide` quasi-deletes messages for `sync-mailbox` to work. Needs a proper solution.
@@ -21,7 +23,10 @@
 
 ## Roadmap
 
-TODO
+0. Fix bugs with new architecture (see above for tracking issue)
+1. Reduce redundant message count checking to improve performance (check in one place)
+2. Extend `folder-hook` to work on description
+3. Simplify `virtual-mailboxes` specification syntax
 
 ---
 
