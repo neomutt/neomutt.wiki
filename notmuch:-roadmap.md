@@ -1,25 +1,32 @@
 ## Known issues
  * Architectural changes introduced several bugs (these are not in a release.) <br/>
-   Tracking at https://github.com/neomutt/neomutt/issues/1369#issuecomment-433672091
+   Tracking: https://github.com/neomutt/neomutt/issues/1369#issuecomment-433672091
  
  * `virtual-mailboxes` lack feature parity with `mailboxes`
    * `sync-mailbox` does not sync with notmuch database, only underlying file changes.
       * `modify-labels-then-hide` quasi-deletes messages for `sync-mailbox` to work. Needs a proper solution.
    * variables substitutions are unsupported
- * `virtual-mailboxes` and `mailboxes` do not mix well together.
+     * Tracking: #1042
+ * `virtual-mailboxes` and `mailboxes` do not mix.
    * `sidebar` can display either `mailboxes` or `virtual-mailboxes`, but never both
    * Require different bindings for `change-folder` and `change-vfolder` to allow navigation
+ * Poor performance with sidebar
+   * Sidebar triggers notmuch recount on every redraw.
+ * Inaccurate message counts for `type=threads` mailboxes
+   * Tracking: #721
+   * Patch: b71ac2b (Blocked: Extreme performance degradation)
+ * No proper mechanism to sync notmuch with underlying file changes
+   * Tracking: #1026
+   * Workaround: Use `folder-hook` or `inotify` (Linux only)
+
+## Goals
+ * Bring `virtual-mailboxes` to feature parity with `mailboxes`
+ * Make `virtual-mailboxes` and `mailboxes` become friends
  * Improve ergonomics
-   * `folder-hook` searches on `virtual-mailboxes` query and not name.
+   * Allow `folder-hook` on description as well as path.
    * Simplify query syntax
       * `notmuch://` is required for all queries so why force the user to type it?
       * Make `query=` implicit for simple queries
-* Poor performance with sidebar
-   * Sidebar repeatedly re-queries notmuch db for unread and total message count. Large number of `virtual-mailboxes` will cause several second redraw times.
-
-## Goals
- * bring `virtual-mailboxes` to feature parity with `mailboxes`
- * make `virtual-mailboxes` and `mailboxes` become friends
 
 ## Roadmap
 
