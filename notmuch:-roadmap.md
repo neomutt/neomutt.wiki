@@ -6,17 +6,17 @@
    * `sync-mailbox` does not sync with notmuch database, only underlying file changes.
       * `modify-labels-then-hide` quasi-deletes messages for `sync-mailbox` to work. Needs a proper solution.
    * variables substitutions are unsupported
-     * Tracking: #1042
+     * Tracking: [#1042](https://github.com/neomutt/neomutt/issues/1042)
  * `virtual-mailboxes` and `mailboxes` do not mix.
    * `sidebar` can display either `mailboxes` or `virtual-mailboxes`, but never both
    * Require different bindings for `change-folder` and `change-vfolder` to allow navigation
  * Poor performance with sidebar
    * Sidebar triggers notmuch recount on every redraw.
  * Inaccurate message counts for `type=threads` mailboxes
-   * Tracking: #721
+   * Tracking: [#721](https://github.com/neomutt/neomutt/issues/721)
    * Patch: b71ac2b (Blocked: Extreme performance degradation)
  * No proper mechanism to sync notmuch with underlying file changes
-   * Tracking: #1026
+   * Tracking: [#1026](https://github.com/neomutt/neomutt/issues/1026)
    * Workaround: Use `folder-hook` or `inotify` (Linux only)
 
 ## Goals
