@@ -7,8 +7,9 @@
  * `virtual-mailboxes` and `mailboxes` do not mix.
    * `sidebar` can display either `mailboxes` or `virtual-mailboxes`, but never both
    * Require different bindings for `change-folder` and `change-vfolder` to allow navigation
- * Poor performance with sidebar
-   * Sidebar triggers notmuch recount on every redraw.
+ * Issues with sidebar integration
+   * Poor performance: sidebar triggers notmuch recount on every redraw.
+   * Flagged messages are not counted.
  * Inaccurate message counts for `type=threads` mailboxes
    * Tracking: [#721](https://github.com/neomutt/neomutt/issues/721)
    * Patch: b71ac2b (Blocked: Extreme performance degradation)
