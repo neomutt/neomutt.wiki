@@ -10,9 +10,12 @@
  * Issues with sidebar integration
    * Poor performance: sidebar triggers notmuch recount on every redraw.
    * Flagged messages are not counted.
- * Inaccurate message counts for `type=threads` mailboxes
-   * Tracking: [#721](https://github.com/neomutt/neomutt/issues/721)
-   * Patch: b71ac2b (Blocked: Extreme performance degradation)
+ * Inaccurate message counting
+   * For `type=threads` mailboxes
+     * Tracking: [#721](https://github.com/neomutt/neomutt/issues/721)
+     * Patch: b71ac2b (Blocked: Extreme performance degradation)
+   * For `limit=` mailboxes
+     * Limitation with `libnotmuch`
  * No proper mechanism to sync notmuch with underlying file changes
    * Tracking: [#1026](https://github.com/neomutt/neomutt/issues/1026)
    * Workaround: Use `folder-hook` or `inotify` (Linux only)
