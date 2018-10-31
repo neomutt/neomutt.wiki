@@ -11,11 +11,11 @@
    * Poor performance: sidebar triggers notmuch recount on every redraw.
    * Flagged messages are not counted.
  * Inaccurate message counting
-   * For `type=threads` mailboxes
+   * For `type=threads` mailboxes. Affects: total count
      * Tracking: [#721](https://github.com/neomutt/neomutt/issues/721)
      * Patch: b71ac2b (Blocked: Extreme performance degradation)
-   * For `limit=` mailboxes
-     * Limitation with `libnotmuch`
+   * For `limit=` mailboxes (edge case for small limits) Affects: unread/flagged
+     * Limitation with `libnotmuch`. Unable to count unread/flagged within first X messages. Counts unread/flagged for query. Manual counting is expensive to call.
  * No proper mechanism to sync notmuch with underlying file changes
    * Tracking: [#1026](https://github.com/neomutt/neomutt/issues/1026)
    * Workaround: Use `folder-hook` or `inotify` (Linux only)
