@@ -2,14 +2,8 @@
  * `virtual-mailboxes` lack feature parity with `mailboxes`
    * `sync-mailbox` does not sync with notmuch database, only underlying file changes.
       * `modify-labels-then-hide` quasi-deletes messages for `sync-mailbox` to work. Needs a proper solution.
-   * variables substitutions are unsupported
-     * Tracking: [#1042](https://github.com/neomutt/neomutt/issues/1042)
- * `virtual-mailboxes` and `mailboxes` do not mix.
-   * `sidebar` can display either `mailboxes` or `virtual-mailboxes`, but never both
-   * Require different bindings for `change-folder` and `change-vfolder` to allow navigation
- * Issues with sidebar integration
-   * Poor performance: sidebar triggers notmuch recount on every redraw.
-   * Flagged messages are not counted.
+   * ~variables substitutions are unsupported~
+     * ~Tracking: [#1042](https://github.com/neomutt/neomutt/issues/1042)~
  * Inaccurate message counting
    * For `type=threads` mailboxes. Affects: total count
      * Tracking: [#721](https://github.com/neomutt/neomutt/issues/721)
@@ -19,15 +13,21 @@
  * No proper mechanism to sync notmuch with underlying file changes
    * Tracking: [#1026](https://github.com/neomutt/neomutt/issues/1026)
    * Workaround: Use `folder-hook` or `inotify` (Linux only)
+* ~`virtual-mailboxes` and `mailboxes` do not mix.~
+   * ~`sidebar` can display either `mailboxes` or `virtual-mailboxes`, but never both~
+   * ~Require different bindings for `change-folder` and `change-vfolder` to allow navigation~
+ * ~Issues with sidebar integration~
+   * ~Poor performance: sidebar triggers notmuch recount on every redraw.~
+   * ~Flagged messages are not counted.~
 
 ## Goals
  * Bring `virtual-mailboxes` to feature parity with `mailboxes`
- * Make `virtual-mailboxes` and `mailboxes` become friends
  * Improve ergonomics
    * Allow `folder-hook` on description as well as path.
    * Simplify query syntax
       * `notmuch://` is required for all queries so why force the user to type it?
       * Make `query=` implicit for simple queries
+ * ~Make `virtual-mailboxes` and `mailboxes` become friends~
 
 ## Roadmap
 
