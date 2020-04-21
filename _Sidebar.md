@@ -1,3 +1,2 @@
 - [**Notmuch Roadmap**](notmuch%3a-roadmap)
-- [**Easy Tasks**](Home)
 - [**Quoting**](Quoting)
