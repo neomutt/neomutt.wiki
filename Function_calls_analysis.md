@@ -14,8 +14,12 @@ porting to Rust :)
 
 [Data is CSV](files/call_freq_location.csv)
 
+
+
+
+
 Function Name       |   Calls other functions times |          Location
--------------------------------------------------------------------
+--------------------|-------------------------------|--------------
 addr_is_intl                              |0          |address/address.c
 addr_is_local                             |0          |address/address.c
 mutt_addrlist_append                      |0          |address/address.c
@@ -356,6 +360,8 @@ mx_msg_padding_size                       |0          |test/pattern/dummy.c
 print_compile_options                     |0          |version.c
 rstrip_in_place                           |0          |version.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 addr_set_intl                             |1          |address/address.c
 addr_set_local                            |1          |address/address.c
 mutt_addr_cat                             |1          |address/address.c
@@ -1041,6 +1047,8 @@ myvar_get                                 |1          |test/pattern/dummy.c
 feature_enabled                           |1          |version.c
 print_copyright                           |1          |version.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 add_message_id                            |2          |send/send.c
 add_references                            |2          |send/send.c
 address_dup                               |2          |config/address.c
@@ -1462,6 +1470,8 @@ window_reflow                             |2          |gui/reflow.c
 write_as_text_part                        |2          |send/body.c
 write_userhdrs                            |2          |send/header.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 abbrev_folder                             |3          |sidebar/window.c
 account_mailbox_remove                    |3          |core/account.c
 add_mailing_lists                         |3          |send/send.c
@@ -1684,6 +1694,8 @@ utf8_to_utf7                              |3          |imap/utf7.c
 valid_pgp_encrypted_handler               |3          |handler.c
 window_notify                             |3          |gui/mutt_window.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 abort_for_missing_attachments             |4          |send/send.c
 account_free                              |4          |core/account.c
 account_mailbox_add                       |4          |core/account.c
@@ -1860,6 +1872,8 @@ update_index_unthreaded                   |4          |index.c
 url_tostring                              |4          |email/url.c
 window_redraw                             |4          |gui/mutt_window.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 active_get_cache                          |5          |nntp/newsrc.c
 alias_alias_observer                      |5          |alias/dlgalias.c
 append_message                            |5          |copy.c
@@ -2000,6 +2014,8 @@ tunnel_socket_open                        |5          |conn/tunnel.c
 update_index                              |5          |index.c
 url_tobuffer                              |5          |email/url.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 address_string_set                        |6          |config/address.c
 append_signature                          |6          |send/send.c
 attach_reply_envelope_defaults            |6          |recvcmd.c
@@ -2086,6 +2102,8 @@ text_enriched_handler                     |6          |enriched.c
 update_tables                             |6          |context.c
 write_one_header                          |6          |send/header.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 check_attachments                         |7          |compose/compose.c
 cmd_parse_list                            |7          |imap/command.c
 cmd_parse_status                          |7          |imap/command.c
@@ -2149,6 +2167,8 @@ send_msg                                  |7          |send/sendmail.c
 smime_command_format_str                  |7          |ncrypt/smime.c
 smime_get_candidates                      |7          |ncrypt/smime.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 bcache_path                               |8          |bcache/bcache.c
 browser_compare                           |8          |browser.c
 cmd_parse_fetch                           |8          |imap/command.c
@@ -2193,6 +2213,8 @@ setup_paths                               |8          |compmbox/compress.c
 smtp_auth_login                           |8          |send/smtp.c
 update_index_threaded                     |8          |index.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 comp_mbox_open_append                     |9          |compmbox/compress.c
 crypt_get_keys                            |9          |ncrypt/crypt.c
 dlg_select_postponed_email                |9          |postpone.c
@@ -2232,6 +2254,8 @@ resolve_types                             |9          |pager.c
 sb_win_init                               |9          |sidebar/observer.c
 trash_append                              |9          |mx.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 cache_expand                              |10         |nntp/newsrc.c
 comp_mbox_open                            |10         |compmbox/compress.c
 ctx_update                                |10         |context.c
@@ -2260,6 +2284,8 @@ smime_class_invoke_import                 |10         |ncrypt/smime.c
 smime_class_send_menu                     |10         |ncrypt/smime.c
 smime_handle_cert_email                   |10         |ncrypt/smime.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 address_header_decode                     |11         |copy.c
 cmd_parse_lsub                            |11         |imap/command.c
 dlg_select_smime_key                      |11         |ncrypt/dlgsmime.c
@@ -2295,6 +2321,8 @@ process_protected_headers                 |11         |commands.c
 status_format_str                         |11         |status.c
 url_parse                                 |11         |email/url.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 add_folder                                |12         |browser.c
 add_folder                                |12         |imap/browse.c
 alias_complete                            |12         |alias/dlgalias.c
@@ -2322,6 +2350,8 @@ smime_class_verify_sender                 |12         |ncrypt/smime.c
 smime_extract_certificate                 |12         |ncrypt/smime.c
 transform_to_7bit                         |12         |send/sendlib.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 dump_config                               |13         |config/dump.c
 icmd_bind                                 |13         |icommands.c
 imap_append_message                       |13         |imap/message.c
@@ -2341,6 +2371,8 @@ pgp_class_verify_one                      |13         |ncrypt/pgp.c
 pop_mbox_open                             |13         |pop/pop.c
 smime_extract_signer_certificate          |13         |ncrypt/smime.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 add_pattern                               |14         |gui/color.c
 alternative_handler                       |14         |handler.c
 cmd_handle_untagged                       |14         |imap/command.c
@@ -2359,6 +2391,8 @@ reopen_mailbox                            |14         |mbox/mbox.c
 rfc2047_decode                            |14         |email/rfc2047.c
 rfc2231_encode_string                     |14         |email/rfc2231.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 bounce_message                            |15         |send/sendlib.c
 format_line                               |15         |help.c
 format_line                               |15         |pager.c
@@ -2372,6 +2406,8 @@ pgp_class_make_key_attachment             |15         |ncrypt/pgpkey.c
 pgp_getkeybystr                           |15         |ncrypt/pgpkey.c
 sb_recalc                                 |15         |sidebar/window.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 ci_bounce_message                         |16         |commands.c
 imap_browse                               |16         |browser.h
 imap_browse                               |16         |imap/browse.c
@@ -2394,6 +2430,8 @@ rfc1524_mailcap_parse                     |16         |mailcap.c
 save_fcc                                  |16         |send/send.c
 smime_class_verify_one                    |16         |ncrypt/smime.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 mutt_attach_bounce                        |17         |recvcmd.c
 mutt_copy_message_fp                      |17         |copy.c
 mutt_expando_format                       |17         |muttlib.c
@@ -2404,6 +2442,8 @@ mx_mbox_open                              |17         |mx.c
 nntp_fetch_headers                        |17         |nntp/nntp.c
 smime_class_build_smime_entity            |17         |ncrypt/smime.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 attach_forward_msgs                       |18         |recvcmd.c
 mutt_buffer_expand_path_regex             |18         |muttlib.c
 mutt_parse_hook                           |18         |hook.c
@@ -2415,6 +2455,8 @@ nntp_msg_open                             |18         |nntp/nntp.c
 pgp_class_find_keys                       |18         |ncrypt/pgp.c
 source_rc                                 |18         |command_parse.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 ev_message                                |19         |editmsg.c
 mutt_get_postponed                        |19         |postpone.c
 mutt_pattern_alias_func                   |19         |pattern/pattern.c
@@ -2424,6 +2466,8 @@ parse_mailboxes                           |19         |command_parse.c
 pgp_class_encrypt_message                 |19         |ncrypt/pgp.c
 pgp_decrypt_part                          |19         |ncrypt/pgp.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 mutt_complete                             |20         |complete.c
 mutt_extract_token                        |20         |init.c
 mutt_extract_token                        |20         |test/pattern/extract.c
@@ -2431,18 +2475,24 @@ nntp_select_server                        |20         |nntp/newsrc.c
 pgp_class_sign_message                    |20         |ncrypt/pgp.c
 pop_fetch_mail                            |20         |pop/pop.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 dlg_select_alias                          |21         |alias/dlgalias.c
 imap_copy_messages                        |21         |imap/message.c
 imap_mbox_open                            |21         |imap/imap.c
 mutt_pattern_exec                         |21         |pattern/exec.c
 mutt_write_fcc                            |21         |send/sendlib.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 change_folder_mailbox                     |22         |index.c
 mutt_compose_attachment                   |22         |mutt_attach.c
 mutt_pattern_func                         |22         |pattern/pattern.c
 mutt_protect                              |22         |ncrypt/crypt.c
 pager_custom_redraw                       |22         |pager.c
 
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 autoview_handler                          |23         |handler.c
 maildir_mbox_check                        |23         |maildir/maildir.c
 mutt_body_handler                         |23         |handler.c
@@ -2451,46 +2501,33 @@ mutt_print_attachment                     |23         |mutt_attach.c
 pgp_class_traditional_encryptsign         |23         |ncrypt/pgp.c
 pop_msg_open                              |23         |pop/pop.c
 smime_class_sign_message                  |23         |ncrypt/smime.c
-
-alias_create                              |24         |alias/alias.c
-mh_mbox_check                             |24         |maildir/mh.c
-
 attach_forward_bodies                     |25         |recvcmd.c
 dlg_select_pgp_key                        |25         |ncrypt/dlgpgp.c
-
 imap_msg_open                             |26         |imap/message.c
-
 mutt_edit_headers                         |27         |mutt_header.c
 smime_handle_entity                       |27         |ncrypt/smime.c
-
 mutt_rfc822_parse_line                    |28         |email/parse.c
 mutt_save_message                         |28         |commands.c
-
 mbox_mbox_sync                            |29         |mbox/mbox.c
 mutt_attach_reply                         |29         |recvcmd.c
 parse_set                                 |29         |command_parse.c
-
 mx_mbox_close                             |30         |mx.c
 pgp_class_application_handler             |30         |ncrypt/pgp.c
-
 mutt_display_message                      |31         |commands.c
 read_headers_fetch_new                    |31         |imap/message.c
-
 dlg_select_query                          |32         |alias/dlgquery.c
-
 mutt_prepare_template                     |33         |postpone.c
-
 dlg_select_attachment                     |34         |recvattach.c
-
 index_format_str                          |37         |hdrline.c
 mutt_view_attachment                      |37         |mutt_attach.c
-
 mutt_enter_string_full                    |41         |enter.c
 mutt_enter_string_full                    |41         |test/pattern/dummy.c
 mutt_menu_loop                            |41         |menu.c
 mutt_menu_loop                            |41         |test/pattern/dummy.c
-
 mutt_init                                 |42         |init.c
+
+Function Name       |   Calls other functions times |          Location
+--------------------|-------------------------------|--------------
 mutt_send_message                         |72         |send/send.c
 mutt_buffer_select_file                   |76         |browser.c
 mutt_buffer_select_file                   |76         |test/pattern/dummy.c
